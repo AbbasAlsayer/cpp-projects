@@ -1,7 +1,6 @@
 #Ignore executable file
-*.cpp
 *.exe
 *.out
-*.0
+*.o
 .vscode/
 #Ignore VS Code local setings
