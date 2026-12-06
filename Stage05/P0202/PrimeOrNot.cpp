@@ -1,7 +1,9 @@
 #include <iostream>
 #include <string>
 #include <cmath>
+
 using namespace std;
+
 enum enPrimeNotPrime { Prime = 1, NotPrime = 2};
 
 int ReadPositiveNumber(string Message)
@@ -11,7 +13,9 @@ int ReadPositiveNumber(string Message)
     {
         cout << Message << endl;
         cin >> Number;
+
     }while (Number <= 0);
+
     return Number;
 }
 enPrimeNotPrime Checkprime(int Number)
@@ -43,5 +47,5 @@ int main()
 {
     PrintPrimeNumberFrom1ToN(ReadPositiveNumber("Pleas enter a positive number ? "));
 
-    return 0;
+    return 0; 
 }
