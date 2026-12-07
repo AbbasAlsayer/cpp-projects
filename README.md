@@ -12,6 +12,7 @@
 
 An example layout showing how the 50 exercises are organized:
 
+```text
 Stage-05-Problem-Solving-Level-1/
 ├── 01_problem_name/
 │ └── main.cpp
