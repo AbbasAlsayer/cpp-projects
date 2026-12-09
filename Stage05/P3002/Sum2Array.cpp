@@ -10,7 +10,7 @@ int ReadRandomNumber(int From, int To)
 
     return RandomNum;
 }
-int ReadNumber(string Message)
+int ReadPositiveNumber(string Message)
 {
     int Number = 0;
 
